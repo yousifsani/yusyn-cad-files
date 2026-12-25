@@ -1,0 +1,39 @@
+# YUSYN CAD files
+
+SOLIDWORKS models built by YUSYN CAD, with their sizes and details. The app itself is not public. They were made with SOLIDWORKS 2026, and older versions cannot open them.
+
+| Folder | Contents |
+| --- | --- |
+| [`rover`](rover/README.md) | Assembly: laser-cut rover, 31 different parts, 79 components |
+| `parts` | The 18 reference parts listed below |
+
+[![Rover](rover/Rover.png)](rover/README.md)
+
+To download everything, choose **Code**, then **Download ZIP**.
+
+## Reference parts
+
+Each file was saved, closed, reopened and measured in SOLIDWORKS. Size, volume and number of bodies matched the values worked out beforehand.
+
+| Part | Description | Size (mm) | Material | Mass |
+| --- | --- | --- | --- | --- |
+| [Bearing block](parts/bearing_block.SLDPRT) | Bearing block 100 wide, 60 high, 40 deep, 42 mm bore, two vertical 11 mm mounting holes 80 mm apart. | 100 × 60 × 40 | Plain Carbon Steel | 1350.78 g |
+| [Bolt blank](parts/bolt_blank.SLDPRT) | M10 x 50 hexagon bolt blank, 16 mm across flats, 6.4 mm head, no thread. | 18.48 × 16 × 56.4 | Plain Carbon Steel | 41.7 g |
+| [Bushing](parts/bushing.SLDPRT) | Flanged bushing: 20 mm outside, 16 mm bore, 25 mm long, 28 mm flange 3 mm thick. | 28 × 28 × 25 | Brass | 31.72 g |
+| [Cylindrical housing](parts/cylindrical_housing.SLDPRT) | Cylindrical housing 80 mm outside, 60 mm long, 68 mm pocket 52 mm deep, 20 mm hole through the base. | 80 × 80 × 60 | 6061 Alloy | 297.63 g |
+| [Enclosure](parts/enclosure.SLDPRT) | Open-top enclosure 100 x 70 x 35 mm with 3 mm walls and floor. | 100 × 35 × 70 | ABS | 53.54 g |
+| [Flange](parts/flange.SLDPRT) | Flange 150 mm diameter, 16 mm thick, hub 70 mm diameter and 30 mm high, 50 mm bore, six 11 mm holes on a 120 mm circle. | 150 × 150 × 46 | AISI 304 | 2390.03 g |
+| [Hexagonal nut blank](parts/hexagonal_nut_blank.SLDPRT) | M10 hexagonal nut blank, 16 mm across flats, 8.4 mm high, 8.5 mm bore, no thread. | 18.48 × 16 × 8.4 | Plain Carbon Steel | 10.81 g |
+| [L bracket](parts/l_bracket.SLDPRT) | L-bracket, legs 60 and 40 mm, 5 mm thick, 50 mm wide. | 60 × 40 × 50 | AISI 304 | 190 g |
+| [Motor mounting plate](parts/motor_mounting_plate.SLDPRT) | NEMA 17 motor plate 60 x 60 x 6 mm, 22.5 mm pilot hole, four 3.4 mm holes on a 31 mm square, 5 mm corner fillets. | 60 × 60 × 6 | 6061 Alloy | 50.94 g |
+| [Mounting bracket](parts/mounting_bracket.SLDPRT) | Bracket plate 100 x 60 x 8 mm with a 40 x 10 mm slot and two 6.6 mm holes. | 100 × 60 × 8 | Plain Carbon Steel | 346.51 g |
+| [Pipe connector](parts/pipe_connector.SLDPRT) | Straight pipe connector 40 mm outside, 80 mm long, 26 mm through bore, 34 mm sockets 30 mm deep at both ends. | 40 × 40 × 80 | ABS | 36.15 g |
+| [Pulley](parts/pulley.SLDPRT) | Flat belt pulley: two 80 mm flanges 4 mm thick, 60 mm rim 25 mm wide between them, 15 mm bore. | 80 × 80 × 33 | 6061 Alloy | 283.68 g |
+| [Rectangular plate](parts/rectangular_plate.SLDPRT) | Aluminium mounting plate 120 x 80 x 10 mm with four M8 clearance holes, 10 mm from the edges to centre. | 120 × 80 × 10 | 6061 Alloy | 252.33 g |
+| [Shaft](parts/shaft.SLDPRT) | Solid shaft, 25 mm diameter, 200 mm long, 1 mm chamfer on both ends. | 25 × 25 × 200 | AISI 1020 | 774.98 g |
+| [Spacer](parts/spacer.SLDPRT) | Spacer, 20 mm outside, 10.5 mm bore, 15 mm long. | 20 × 20 × 15 | AISI 304 | 27.31 g |
+| [Stepped shaft](parts/stepped_shaft.SLDPRT) | Stepped shaft: 30 mm x 50, then 24 mm x 40, then 18 mm x 30. | 30 × 30 × 120 | AISI 1020 | 482.47 g |
+| [Support frame](parts/support_frame.SLDPRT) | Rectangular support frame 200 x 150 mm outside, 20 mm bars, 12 mm thick, 1 mm rim chamfer on four 9 mm corner holes. | 200 × 150 × 12 | Plain Carbon Steel | 1135.87 g |
+| [U bracket](parts/u_bracket.SLDPRT) | U-bracket 60 wide, 40 high, 4 mm thick, 30 deep, one 9 mm hole through both legs 28 mm up. | 60 × 40 × 30 | Plain Carbon Steel | 119.58 g |
+
+These checks cover geometry only. Nobody has checked the parts for strength or fitness for use.
