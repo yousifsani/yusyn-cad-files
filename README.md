@@ -4,12 +4,35 @@ SOLIDWORKS models built by YUSYN CAD, with their sizes and details. The app itse
 
 | Folder | Contents |
 | --- | --- |
+| [`robot-arm`](robot-arm/README.md) | Assembly: robot arm, 25 different parts, 61 components |
+| [`gripper`](gripper/README.md) | Assembly: gripper, 20 different parts, 47 components |
+| [`linear-slide`](linear-slide/README.md) | Assembly: linear slide, 19 different parts, 60 components |
+| [`camera-mount`](camera-mount/README.md) | Assembly: pan-tilt camera mount, 15 different parts, 30 components |
+| [`conveyor`](conveyor/README.md) | Assembly: mini conveyor, 20 different parts, 59 components |
+| [`line-follower`](line-follower/README.md) | Assembly: line follower robot, 27 different parts, 64 components |
 | [`rover`](rover/README.md) | Assembly: laser-cut rover, 31 different parts, 79 components |
 | `parts` | The 18 reference parts listed below |
 
 [![Rover](rover/Rover.png)](rover/README.md)
 
 To download everything, choose **Code**, then **Download ZIP**.
+
+## Mechatronics assemblies
+
+Original designs. SOLIDWORKS found no clashes in any of them.
+
+| Assembly | What it is | Different parts | Components | Size (mm) |
+| --- | --- | --- | --- | --- |
+| [Robot arm](robot-arm/README.md) | A desktop robot arm that turns at the base, shoulder, elbow and wrist, and picks things up with a suction cup. | 25 | 61 | 319.09 × 278.88 × 160 |
+| [Gripper](gripper/README.md) | A parallel gripper. One servo turns a pair of gears, and four links keep the fingers parallel while they open and close. | 20 | 47 | 138.71 × 188.38 × 73.5 |
+| [Linear slide](linear-slide/README.md) | A motorised slide. A NEMA 17 motor turns a leadscrew that moves a carriage along two rails. | 19 | 60 | 380 × 64 × 100 |
+| [Pan-tilt camera mount](camera-mount/README.md) | A small mount that pans and tilts a camera with two micro servos. | 15 | 30 | 90 × 122.66 × 99.5 |
+| [Mini conveyor](conveyor/README.md) | A tabletop belt conveyor with a NEMA 17 motor, a pair of light sensors and two sample boxes. | 20 | 59 | 430 × 144 × 227 |
+| [Line follower robot](line-follower/README.md) | A two-wheel robot with a caster, five line sensors, a distance sensor, a controller board and two battery cells. | 27 | 64 | 164.6 × 114 × 166 |
+
+| [![Robot arm](<robot-arm/Robot arm.png>)](robot-arm/README.md) | [![Gripper](<gripper/Gripper.png>)](gripper/README.md) | [![Linear slide](<linear-slide/Linear slide.png>)](linear-slide/README.md) |
+| --- | --- | --- |
+| [![Pan-tilt camera mount](<camera-mount/Pan-tilt camera mount.png>)](camera-mount/README.md) | [![Mini conveyor](<conveyor/Mini conveyor.png>)](conveyor/README.md) | [![Line follower robot](<line-follower/Line follower robot.png>)](line-follower/README.md) |
 
 ## Reference parts
 
