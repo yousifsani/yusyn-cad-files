@@ -10,6 +10,18 @@ SOLIDWORKS models built by YUSYN CAD, with their sizes and details. The app itse
 | [`camera-mount`](camera-mount/README.md) | Assembly: pan-tilt camera mount, 15 different parts, 30 components |
 | [`conveyor`](conveyor/README.md) | Assembly: mini conveyor, 20 different parts, 59 components |
 | [`line-follower`](line-follower/README.md) | Assembly: line follower robot, 27 different parts, 64 components |
+| [`scara`](scara/README.md) | Assembly: SCARA robot, 20 different parts, 49 components |
+| [`delta`](delta/README.md) | Assembly: delta robot, 19 different parts, 80 components |
+| [`plotter`](plotter/README.md) | Assembly: XY plotter, 28 different parts, 114 components |
+| [`quadcopter`](quadcopter/README.md) | Assembly: quadcopter, 19 different parts, 80 components |
+| [`planetary`](planetary/README.md) | Assembly: planetary gearbox, 15 different parts, 45 components |
+| [`hexapod`](hexapod/README.md) | Assembly: six-leg motion platform, 15 different parts, 85 components |
+| [`tracked-robot`](tracked-robot/README.md) | Assembly: tracked robot, 24 different parts, 76 components |
+| [`indexer`](indexer/README.md) | Assembly: indexing table, 21 different parts, 47 components |
+| [`scissor-lift`](scissor-lift/README.md) | Assembly: scissor lift, 20 different parts, 81 components |
+| [`pump`](pump/README.md) | Assembly: peristaltic pump, 16 different parts, 33 components |
+| [`walker`](walker/README.md) | Assembly: four-legged robot, 16 different parts, 68 components |
+| [`solar-tracker`](solar-tracker/README.md) | Assembly: solar tracker, 19 different parts, 51 components |
 | [`rover`](rover/README.md) | Assembly: laser-cut rover, 31 different parts, 79 components |
 | `parts` | The 18 reference parts listed below |
 
@@ -19,7 +31,7 @@ To download everything, choose **Code**, then **Download ZIP**.
 
 ## Mechatronics assemblies
 
-Original designs. SOLIDWORKS found no clashes in any of them.
+Eighteen original designs with 1,130 components in all. SOLIDWORKS found no clashes in any of them.
 
 | Assembly | What it is | Different parts | Components | Size (mm) |
 | --- | --- | --- | --- | --- |
@@ -29,10 +41,26 @@ Original designs. SOLIDWORKS found no clashes in any of them.
 | [Pan-tilt camera mount](camera-mount/README.md) | A small mount that pans and tilts a camera with two micro servos. | 15 | 30 | 90 × 122.66 × 99.5 |
 | [Mini conveyor](conveyor/README.md) | A tabletop belt conveyor with a NEMA 17 motor, a pair of light sensors and two sample boxes. | 20 | 59 | 430 × 144 × 227 |
 | [Line follower robot](line-follower/README.md) | A two-wheel robot with a caster, five line sensors, a distance sensor, a controller board and two battery cells. | 27 | 64 | 164.6 × 114 × 166 |
+| [SCARA robot](scara/README.md) | A pick-and-place robot with two arms that swing flat and a tool that moves up and down. | 20 | 49 | 354.36 × 227 × 175.39 |
+| [Delta robot](delta/README.md) | A three-arm delta robot that keeps its tool level while it moves. | 19 | 80 | 329.57 × 336 × 318.44 |
+| [XY plotter](plotter/README.md) | A pen plotter with belts on both axes and a servo that lifts the pen. | 28 | 114 | 540 × 154 × 480 |
+| [Quadcopter](quadcopter/README.md) | A quadcopter with four brushless motors, a flight controller, a camera and GPS. | 19 | 80 | 383.25 × 139 × 383.25 |
+| [Planetary gearbox](planetary/README.md) | A one-stage planetary gearbox on a NEMA 17 motor, with a 4:1 reduction. | 15 | 45 | 140 × 130.3 × 140 |
+| [Six-leg motion platform](hexapod/README.md) | A motion platform on six linear actuators, the layout used in flight simulators. | 15 | 85 | 250 × 189.8 × 250 |
+| [Tracked robot](tracked-robot/README.md) | A robot on two rubber tracks, with two gear motors, distance sensors and a lidar. | 24 | 76 | 221.61 × 99 × 178 |
+| [Indexing table](indexer/README.md) | A turntable that stops at four stations. A Geneva drive turns it a quarter turn for each turn of the motor. | 21 | 47 | 225 × 172 × 170 |
+| [Scissor lift](scissor-lift/README.md) | A two-stage scissor lift driven by a NEMA 17 motor and a leadscrew. | 20 | 81 | 290 × 212 × 150 |
+| [Peristaltic pump](pump/README.md) | A peristaltic pump. Three rollers press along a tube to move liquid without touching it. | 16 | 33 | 120 × 91.6 × 155 |
+| [Four-legged robot](walker/README.md) | A four-legged walking robot with two micro servos in each leg. | 16 | 68 | 261.12 × 116 × 235.12 |
+| [Solar tracker](solar-tracker/README.md) | A small solar panel that turns and tilts to follow the sun. | 19 | 51 | 189.85 × 243.24 × 180 |
 
 | [![Robot arm](<robot-arm/Robot arm.png>)](robot-arm/README.md) | [![Gripper](<gripper/Gripper.png>)](gripper/README.md) | [![Linear slide](<linear-slide/Linear slide.png>)](linear-slide/README.md) |
 | --- | --- | --- |
 | [![Pan-tilt camera mount](<camera-mount/Pan-tilt camera mount.png>)](camera-mount/README.md) | [![Mini conveyor](<conveyor/Mini conveyor.png>)](conveyor/README.md) | [![Line follower robot](<line-follower/Line follower robot.png>)](line-follower/README.md) |
+| [![SCARA robot](<scara/SCARA robot.png>)](scara/README.md) | [![Delta robot](<delta/Delta robot.png>)](delta/README.md) | [![XY plotter](<plotter/XY plotter.png>)](plotter/README.md) |
+| [![Quadcopter](<quadcopter/Quadcopter.png>)](quadcopter/README.md) | [![Planetary gearbox](<planetary/Planetary gearbox.png>)](planetary/README.md) | [![Six-leg motion platform](<hexapod/Six-leg motion platform.png>)](hexapod/README.md) |
+| [![Tracked robot](<tracked-robot/Tracked robot.png>)](tracked-robot/README.md) | [![Indexing table](<indexer/Indexing table.png>)](indexer/README.md) | [![Scissor lift](<scissor-lift/Scissor lift.png>)](scissor-lift/README.md) |
+| [![Peristaltic pump](<pump/Peristaltic pump.png>)](pump/README.md) | [![Four-legged robot](<walker/Four-legged robot.png>)](walker/README.md) | [![Solar tracker](<solar-tracker/Solar tracker.png>)](solar-tracker/README.md) |
 
 ## Reference parts
 

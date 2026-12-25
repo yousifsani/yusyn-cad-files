@@ -67,3 +67,9 @@ Sizes and volumes were measured in SOLIDWORKS after each file was saved and reop
 - Parts are fixed in position. There are no mates, so the wheels and suspension do not move.
 - No materials are set, so SOLIDWORKS cannot give a real weight.
 - Strength, motor power and electronics have not been checked.
+
+The recipe is in [`backend/cad/rover.py`](../../backend/cad/rover.py). To build it again:
+
+```powershell
+.venv\Scripts\python -m backend.cad.rover OUTPUT_FOLDER
+```
