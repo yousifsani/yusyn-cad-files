@@ -1,33 +1,22 @@
 # YUSYN CAD files
 
-SOLIDWORKS models built by YUSYN CAD, with their sizes and details. The app itself is not public. They were made with SOLIDWORKS 2026, and older versions cannot open them.
-
-| Folder | Contents |
-| --- | --- |
-| [`robot-arm`](robot-arm/README.md) | Assembly: robot arm, 25 different parts, 61 components |
-| [`gripper`](gripper/README.md) | Assembly: gripper, 20 different parts, 47 components |
-| [`linear-slide`](linear-slide/README.md) | Assembly: linear slide, 19 different parts, 60 components |
-| [`camera-mount`](camera-mount/README.md) | Assembly: pan-tilt camera mount, 15 different parts, 30 components |
-| [`conveyor`](conveyor/README.md) | Assembly: mini conveyor, 20 different parts, 59 components |
-| [`line-follower`](line-follower/README.md) | Assembly: line follower robot, 27 different parts, 64 components |
-| [`scara`](scara/README.md) | Assembly: SCARA robot, 20 different parts, 49 components |
-| [`delta`](delta/README.md) | Assembly: delta robot, 19 different parts, 80 components |
-| [`plotter`](plotter/README.md) | Assembly: XY plotter, 28 different parts, 114 components |
-| [`quadcopter`](quadcopter/README.md) | Assembly: quadcopter, 19 different parts, 80 components |
-| [`planetary`](planetary/README.md) | Assembly: planetary gearbox, 15 different parts, 45 components |
-| [`hexapod`](hexapod/README.md) | Assembly: six-leg motion platform, 15 different parts, 85 components |
-| [`tracked-robot`](tracked-robot/README.md) | Assembly: tracked robot, 24 different parts, 76 components |
-| [`indexer`](indexer/README.md) | Assembly: indexing table, 21 different parts, 47 components |
-| [`scissor-lift`](scissor-lift/README.md) | Assembly: scissor lift, 20 different parts, 81 components |
-| [`pump`](pump/README.md) | Assembly: peristaltic pump, 16 different parts, 33 components |
-| [`walker`](walker/README.md) | Assembly: four-legged robot, 16 different parts, 68 components |
-| [`solar-tracker`](solar-tracker/README.md) | Assembly: solar tracker, 19 different parts, 51 components |
-| [`rover`](rover/README.md) | Assembly: laser-cut rover, 31 different parts, 79 components |
-| `parts` | The 18 reference parts listed below |
+19 robotics and mechatronics machines, plus 18 reference parts, as native SOLIDWORKS files. Every folder has the assembly, its parts, a picture, and a table of sizes.
 
 [![Rover](rover/Rover.png)](rover/README.md)
 
-To download everything, choose **Code**, then **Download ZIP**.
+[Gallery](#gallery) · [All machines](#mechatronics-assemblies) · [Reference parts](#reference-parts) · [Download](#download)
+
+## Gallery
+
+Click a picture to open its page.
+
+| [![Robot arm](<robot-arm/Robot arm.png>)](robot-arm/README.md) | [![Gripper](<gripper/Gripper.png>)](gripper/README.md) | [![Linear slide](<linear-slide/Linear slide.png>)](linear-slide/README.md) |
+| --- | --- | --- |
+| [![Pan-tilt camera mount](<camera-mount/Pan-tilt camera mount.png>)](camera-mount/README.md) | [![Mini conveyor](<conveyor/Mini conveyor.png>)](conveyor/README.md) | [![Line follower robot](<line-follower/Line follower robot.png>)](line-follower/README.md) |
+| [![SCARA robot](<scara/SCARA robot.png>)](scara/README.md) | [![Delta robot](<delta/Delta robot.png>)](delta/README.md) | [![XY plotter](<plotter/XY plotter.png>)](plotter/README.md) |
+| [![Quadcopter](<quadcopter/Quadcopter.png>)](quadcopter/README.md) | [![Planetary gearbox](<planetary/Planetary gearbox.png>)](planetary/README.md) | [![Six-leg motion platform](<hexapod/Six-leg motion platform.png>)](hexapod/README.md) |
+| [![Tracked robot](<tracked-robot/Tracked robot.png>)](tracked-robot/README.md) | [![Indexing table](<indexer/Indexing table.png>)](indexer/README.md) | [![Scissor lift](<scissor-lift/Scissor lift.png>)](scissor-lift/README.md) |
+| [![Peristaltic pump](<pump/Peristaltic pump.png>)](pump/README.md) | [![Four-legged robot](<walker/Four-legged robot.png>)](walker/README.md) | [![Solar tracker](<solar-tracker/Solar tracker.png>)](solar-tracker/README.md) |
 
 ## Mechatronics assemblies
 
@@ -54,13 +43,17 @@ Eighteen original designs with 1,130 components in all. SOLIDWORKS found no clas
 | [Four-legged robot](walker/README.md) | A four-legged walking robot with two micro servos in each leg. | 16 | 68 | 261.12 × 116 × 235.12 |
 | [Solar tracker](solar-tracker/README.md) | A small solar panel that turns and tilts to follow the sun. | 19 | 51 | 189.85 × 243.24 × 180 |
 
-| [![Robot arm](<robot-arm/Robot arm.png>)](robot-arm/README.md) | [![Gripper](<gripper/Gripper.png>)](gripper/README.md) | [![Linear slide](<linear-slide/Linear slide.png>)](linear-slide/README.md) |
-| --- | --- | --- |
-| [![Pan-tilt camera mount](<camera-mount/Pan-tilt camera mount.png>)](camera-mount/README.md) | [![Mini conveyor](<conveyor/Mini conveyor.png>)](conveyor/README.md) | [![Line follower robot](<line-follower/Line follower robot.png>)](line-follower/README.md) |
-| [![SCARA robot](<scara/SCARA robot.png>)](scara/README.md) | [![Delta robot](<delta/Delta robot.png>)](delta/README.md) | [![XY plotter](<plotter/XY plotter.png>)](plotter/README.md) |
-| [![Quadcopter](<quadcopter/Quadcopter.png>)](quadcopter/README.md) | [![Planetary gearbox](<planetary/Planetary gearbox.png>)](planetary/README.md) | [![Six-leg motion platform](<hexapod/Six-leg motion platform.png>)](hexapod/README.md) |
-| [![Tracked robot](<tracked-robot/Tracked robot.png>)](tracked-robot/README.md) | [![Indexing table](<indexer/Indexing table.png>)](indexer/README.md) | [![Scissor lift](<scissor-lift/Scissor lift.png>)](scissor-lift/README.md) |
-| [![Peristaltic pump](<pump/Peristaltic pump.png>)](pump/README.md) | [![Four-legged robot](<walker/Four-legged robot.png>)](walker/README.md) | [![Solar tracker](<solar-tracker/Solar tracker.png>)](solar-tracker/README.md) |
+### Rover
+
+| Assembly | What it is | Different parts | Components | Size (mm) |
+| --- | --- | --- | --- | --- |
+| [Rover](rover/README.md) | A laser-cut, four-wheel rover with a cargo box and a camera head, modelled from a picture of an existing kit. | 31 | 79 | 244 × 142 × 178 |
+
+## Download
+
+Choose **Code**, then **Download ZIP**. Keep each folder together, because an assembly loads its parts from the same place.
+
+The models were built by YUSYN CAD with SOLIDWORKS 2026, and older versions cannot open them. The app itself is not public.
 
 ## Reference parts
 
