@@ -1,6 +1,6 @@
 # YUSYN CAD files
 
-29 robotics and mechatronics machines, plus 18 reference parts, as native SOLIDWORKS files. Every folder has the assembly, its parts, a picture, and a table of sizes.
+49 robotics and mechatronics machines, plus 18 reference parts, as native SOLIDWORKS files. Every folder has the assembly, its parts, a picture, and a table of sizes.
 
 [![Rover](rover/Rover.png)](rover/README.md)
 
@@ -20,11 +20,17 @@ Click a picture to open its page.
 | [![Self-balancing robot](<balancer/Self-balancing robot.png>)](balancer/README.md) | [![Reaction wheel pendulum](<pendulum/Reaction wheel pendulum.png>)](pendulum/README.md) | [![Omni-wheel robot](<omni-robot/Omni-wheel robot.png>)](omni-robot/README.md) |
 | [![Rack and pinion actuator](<rack-actuator/Rack and pinion actuator.png>)](rack-actuator/README.md) | [![Desktop 3D printer](<printer/Desktop 3D printer.png>)](printer/README.md) | [![Wind turbine](<wind-turbine/Wind turbine.png>)](wind-turbine/README.md) |
 | [![Turntable 3D scanner](<scanner/Turntable 3D scanner.png>)](scanner/README.md) | [![Warehouse lift robot](<warehouse-robot/Warehouse lift robot.png>)](warehouse-robot/README.md) | [![Coil winder](<coil-winder/Coil winder.png>)](coil-winder/README.md) |
-| [![Pipe inspection robot](<pipe-robot/Pipe inspection robot.png>)](pipe-robot/README.md) |  |  |
+| [![Pipe inspection robot](<pipe-robot/Pipe inspection robot.png>)](pipe-robot/README.md) | [![Two-stage gearbox](<spur-gearbox/Two-stage gearbox.png>)](spur-gearbox/README.md) | [![Cycloidal drive](<cycloidal-drive/Cycloidal drive.png>)](cycloidal-drive/README.md) |
+| [![Crank press](<crank-press/Crank press.png>)](crank-press/README.md) | [![Motor test bench](<motor-bench/Motor test bench.png>)](motor-bench/README.md) | [![Magazine feeder](<magazine-feeder/Magazine feeder.png>)](magazine-feeder/README.md) |
+| [![Cam test rig](<cam-rig/Cam test rig.png>)](cam-rig/README.md) | [![Desktop CNC router](<cnc-router/Desktop CNC router.png>)](cnc-router/README.md) | [![Automatic storage rack](<storage-rack/Automatic storage rack.png>)](storage-rack/README.md) |
+| [![Rotary filling station](<filling-station/Rotary filling station.png>)](filling-station/README.md) | [![Colour sorting station](<sorting-station/Colour sorting station.png>)](sorting-station/README.md) | [![Mecanum robot](<mecanum-robot/Mecanum robot.png>)](mecanum-robot/README.md) |
+| [![Steering robot car](<steering-car/Steering robot car.png>)](steering-car/README.md) | [![Robot hand](<robot-hand/Robot hand.png>)](robot-hand/README.md) | [![Three-axis camera gimbal](<gimbal/Three-axis camera gimbal.png>)](gimbal/README.md) |
+| [![Robot lawn mower](<lawn-mower/Robot lawn mower.png>)](lawn-mower/README.md) | [![Underwater robot](<underwater-robot/Underwater robot.png>)](underwater-robot/README.md) | [![Rotary pendulum](<rotary-pendulum/Rotary pendulum.png>)](rotary-pendulum/README.md) |
+| [![Ball balancing table](<ball-table/Ball balancing table.png>)](ball-table/README.md) | [![Six-wheel rocker robot](<rocker-robot/Six-wheel rocker robot.png>)](rocker-robot/README.md) | [![Palletising robot arm](<palletizer/Palletising robot arm.png>)](palletizer/README.md) |
 
 ## Mechatronics assemblies
 
-Twenty-eight original designs with 1,976 components in all. SOLIDWORKS found no clashes in any of them.
+Forty-eight original designs with 3,390 components in all. SOLIDWORKS found no clashes in any of them.
 
 | Assembly | What it is | Different parts | Components | Size (mm) |
 | --- | --- | --- | --- | --- |
@@ -56,6 +62,26 @@ Twenty-eight original designs with 1,976 components in all. SOLIDWORKS found no 
 | [Warehouse lift robot](warehouse-robot/README.md) | A low robot that drives under a load, lifts it and carries it away. | 23 | 67 | 316 × 239.6 × 232 |
 | [Coil winder](coil-winder/README.md) | A machine that winds copper wire onto a bobbin. A guide moves along the bobbin to lay the wire evenly. | 24 | 42 | 302 × 128 × 159 |
 | [Pipe inspection robot](pipe-robot/README.md) | A robot that drives through a pipe to inspect it, held in the middle by three sprung legs. | 21 | 106 | 286 × 209.5 × 208 |
+| [Two-stage gearbox](spur-gearbox/README.md) | A two-stage spur gearbox on a NEMA 17 motor, with a 6.25:1 reduction. | 21 | 44 | 250 × 142 × 146 |
+| [Cycloidal drive](cycloidal-drive/README.md) | A compact cycloidal drive with an 11:1 reduction. Two discs roll inside a ring of twelve pins. | 18 | 60 | 144 × 124.8 × 124 |
+| [Crank press](crank-press/README.md) | A small press. A motor turns a crank, and a guided ram pushes a punch into a die. | 25 | 59 | 200 × 256 × 180 |
+| [Motor test bench](motor-bench/README.md) | A bench for testing small motors. It measures torque and speed while a magnetic brake loads the motor. | 25 | 43 | 376 × 138 × 156 |
+| [Magazine feeder](magazine-feeder/README.md) | A feeder that holds a stack of blocks and pushes them out one at a time with an air cylinder. | 19 | 56 | 320 × 212.8 × 130 |
+| [Cam test rig](cam-rig/README.md) | A test rig for a cam and roller follower, with a probe that measures the follower's position. | 20 | 35 | 162 × 314 × 123 |
+| [Desktop CNC router](cnc-router/README.md) | A desktop CNC router with a moving bed and a leadscrew on each of its three axes. | 38 | 123 | 338 × 288 × 386 |
+| [Automatic storage rack](storage-rack/README.md) | An automatic storage rack. A crane drives along twelve cells and puts crates in or takes them out. | 34 | 91 | 440 × 317 × 240 |
+| [Rotary filling station](filling-station/README.md) | A turntable that fills bottles at one place and screws on caps at another. | 35 | 77 | 320 × 410.8 × 320 |
+| [Colour sorting station](sorting-station/README.md) | A conveyor that sorts cubes by colour. A camera looks at each cube and two air cylinders push it into a bin. | 29 | 70 | 482 × 192 × 320 |
+| [Mecanum robot](mecanum-robot/README.md) | A robot on four mecanum wheels. It can drive forwards, sideways and diagonally, and turn on the spot. | 20 | 117 | 285.2 × 147 × 241.6 |
+| [Steering robot car](steering-car/README.md) | A robot car that steers its front wheels like a real car. | 41 | 96 | 271.6 × 124 × 162 |
+| [Robot hand](robot-hand/README.md) | A robot hand on a stand, with four fingers and a thumb that each bend at three joints. | 21 | 120 | 183.26 × 313.13 × 136 |
+| [Three-axis camera gimbal](gimbal/README.md) | A handheld gimbal that keeps a camera level with three brushless motors. | 21 | 47 | 140 × 278 × 156 |
+| [Robot lawn mower](lawn-mower/README.md) | A robot lawn mower with two driven wheels, two casters and three small swinging blades. | 29 | 69 | 343 × 163 × 278 |
+| [Underwater robot](underwater-robot/README.md) | An underwater robot with four thrusters, a camera dome, two lights and a claw. | 21 | 54 | 365 × 202 × 299.6 |
+| [Rotary pendulum](rotary-pendulum/README.md) | A rotary inverted pendulum. A motor swings an arm sideways to keep a bar balanced upright. It is a common control engineering experiment. | 24 | 57 | 206.8 × 354.35 × 160 |
+| [Ball balancing table](ball-table/README.md) | A table that tilts in two directions to keep a ball in the middle, while a camera watches it. | 26 | 63 | 320 × 327 × 280 |
+| [Six-wheel rocker robot](rocker-robot/README.md) | A six-wheel robot for rough ground. Its rocker arms let the wheels follow bumps, like the Mars rovers. | 27 | 59 | 288 × 248 × 244 |
+| [Palletising robot arm](palletizer/README.md) | A robot arm that stacks boxes on a pallet. Extra rods keep the gripper level as the arm moves. | 33 | 74 | 383.55 × 358.21 × 200 |
 
 ### Rover
 
