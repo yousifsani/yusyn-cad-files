@@ -18,7 +18,7 @@ Open [Mecanum robot.SLDASM](<Mecanum robot.SLDASM>) in SOLIDWORKS 2026 or later.
 - Each wheel has eight rollers set at 45° and is about 76 mm in diameter.
 - Each wheel is driven directly by its own NEMA 17 motor.
 - The rollers are stepped cylinders. Real ones are barrel-shaped so that the wheel rolls smoothly.
-- It has a lidar and a distance sensor at each end.
+- It has a lidar on top and a distance sensor at each end.
 - Motors, servos and bearings have their usual outside sizes but are simplified. Compare them with the ones you buy.
 - Parts are fixed in position. There are no mates, so nothing moves.
 - No materials are set, so SOLIDWORKS cannot give a real weight.

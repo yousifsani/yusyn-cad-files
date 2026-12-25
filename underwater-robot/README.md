@@ -20,6 +20,7 @@ Open [Underwater robot.SLDASM](<Underwater robot.SLDASM>) in SOLIDWORKS 2026 or 
 - The dome is modelled in steps and the propeller blades are flat. Buy the real parts instead of making these.
 - The seals are not modelled, and pressure, floating and balance have not been calculated. It is not waterproof as drawn.
 - The hull, floats and thrusters have no fixing screws, and the claw does not open.
+- The back cap is only plugged into the hull. Its six screws do not reach the hull, so add a flange for them to screw into.
 - Motors, servos and bearings have their usual outside sizes but are simplified. Compare them with the ones you buy.
 - Parts are fixed in position. There are no mates, so nothing moves.
 - No materials are set, so SOLIDWORKS cannot give a real weight.
