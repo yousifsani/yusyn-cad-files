@@ -1,6 +1,6 @@
 # YUSYN CAD files
 
-19 robotics and mechatronics machines, plus 18 reference parts, as native SOLIDWORKS files. Every folder has the assembly, its parts, a picture, and a table of sizes.
+29 robotics and mechatronics machines, plus 18 reference parts, as native SOLIDWORKS files. Every folder has the assembly, its parts, a picture, and a table of sizes.
 
 [![Rover](rover/Rover.png)](rover/README.md)
 
@@ -17,10 +17,14 @@ Click a picture to open its page.
 | [![Quadcopter](<quadcopter/Quadcopter.png>)](quadcopter/README.md) | [![Planetary gearbox](<planetary/Planetary gearbox.png>)](planetary/README.md) | [![Six-leg motion platform](<hexapod/Six-leg motion platform.png>)](hexapod/README.md) |
 | [![Tracked robot](<tracked-robot/Tracked robot.png>)](tracked-robot/README.md) | [![Indexing table](<indexer/Indexing table.png>)](indexer/README.md) | [![Scissor lift](<scissor-lift/Scissor lift.png>)](scissor-lift/README.md) |
 | [![Peristaltic pump](<pump/Peristaltic pump.png>)](pump/README.md) | [![Four-legged robot](<walker/Four-legged robot.png>)](walker/README.md) | [![Solar tracker](<solar-tracker/Solar tracker.png>)](solar-tracker/README.md) |
+| [![Self-balancing robot](<balancer/Self-balancing robot.png>)](balancer/README.md) | [![Reaction wheel pendulum](<pendulum/Reaction wheel pendulum.png>)](pendulum/README.md) | [![Omni-wheel robot](<omni-robot/Omni-wheel robot.png>)](omni-robot/README.md) |
+| [![Rack and pinion actuator](<rack-actuator/Rack and pinion actuator.png>)](rack-actuator/README.md) | [![Desktop 3D printer](<printer/Desktop 3D printer.png>)](printer/README.md) | [![Wind turbine](<wind-turbine/Wind turbine.png>)](wind-turbine/README.md) |
+| [![Turntable 3D scanner](<scanner/Turntable 3D scanner.png>)](scanner/README.md) | [![Warehouse lift robot](<warehouse-robot/Warehouse lift robot.png>)](warehouse-robot/README.md) | [![Coil winder](<coil-winder/Coil winder.png>)](coil-winder/README.md) |
+| [![Pipe inspection robot](<pipe-robot/Pipe inspection robot.png>)](pipe-robot/README.md) |  |  |
 
 ## Mechatronics assemblies
 
-Eighteen original designs with 1,130 components in all. SOLIDWORKS found no clashes in any of them.
+Twenty-eight original designs with 1,976 components in all. SOLIDWORKS found no clashes in any of them.
 
 | Assembly | What it is | Different parts | Components | Size (mm) |
 | --- | --- | --- | --- | --- |
@@ -42,6 +46,16 @@ Eighteen original designs with 1,130 components in all. SOLIDWORKS found no clas
 | [Peristaltic pump](pump/README.md) | A peristaltic pump. Three rollers press along a tube to move liquid without touching it. | 16 | 33 | 120 × 91.6 × 155 |
 | [Four-legged robot](walker/README.md) | A four-legged walking robot with two micro servos in each leg. | 16 | 68 | 261.12 × 116 × 235.12 |
 | [Solar tracker](solar-tracker/README.md) | A small solar panel that turns and tilts to follow the sun. | 19 | 51 | 189.85 × 243.24 × 180 |
+| [Self-balancing robot](balancer/README.md) | A robot that stands on two wheels and has to keep its balance by driving them. | 20 | 57 | 85.6 × 226 × 160 |
+| [Reaction wheel pendulum](pendulum/README.md) | A pendulum that balances upright by speeding up and slowing down a heavy wheel. It is a common control engineering experiment. | 24 | 69 | 200 × 300 × 139 |
+| [Omni-wheel robot](omni-robot/README.md) | A round robot on three omni wheels. It can move in any direction without turning. | 21 | 150 | 220 × 186 × 220 |
+| [Rack and pinion actuator](rack-actuator/README.md) | A linear actuator. A gear on a NEMA 17 motor moves a toothed bar along a rail. | 20 | 56 | 280 × 96.6 × 130 |
+| [Desktop 3D printer](printer/README.md) | A desktop 3D printer with a moving bed, two leadscrews for height and belts for the other two directions. | 43 | 188 | 480 × 340 × 327.8 |
+| [Wind turbine](wind-turbine/README.md) | A small model wind turbine that turns itself into the wind with a tail. | 21 | 36 | 360 × 510 × 333.95 |
+| [Turntable 3D scanner](scanner/README.md) | A scanner that turns an object on a table while a camera and two lasers measure it. | 28 | 75 | 295 × 286 × 160 |
+| [Warehouse lift robot](warehouse-robot/README.md) | A low robot that drives under a load, lifts it and carries it away. | 23 | 67 | 316 × 239.6 × 232 |
+| [Coil winder](coil-winder/README.md) | A machine that winds copper wire onto a bobbin. A guide moves along the bobbin to lay the wire evenly. | 24 | 42 | 302 × 128 × 159 |
+| [Pipe inspection robot](pipe-robot/README.md) | A robot that drives through a pipe to inspect it, held in the middle by three sprung legs. | 21 | 106 | 286 × 209.5 × 208 |
 
 ### Rover
 
