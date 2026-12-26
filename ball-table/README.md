@@ -25,6 +25,14 @@ Open [Ball balancing table.SLDASM](<Ball balancing table.SLDASM>) in SOLIDWORKS 
 - No materials are set, so SOLIDWORKS cannot give a real weight.
 - This is an original design that nobody has built yet. Strength, motor power and electronics have not been checked.
 
+## License
+
+© 2026 Yousif Sani. This design is licensed under [Creative Commons Attribution 4.0](https://creativecommons.org/licenses/by/4.0/). Anyone who uses, changes or shares it must give credit, for example:
+
+> "Ball balancing table" by Yousif Sani (github.com/yousifsani), licensed under CC BY 4.0
+
+They must also link to the license and say if they changed anything.
+
 ## Parts
 
 Sizes and volumes were measured in SOLIDWORKS after each file was saved and reopened. Sizes are in the part's own axes.

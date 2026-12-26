@@ -22,6 +22,10 @@ The model was reconstructed from one dimensioned picture of an existing kit. It 
 
 **Everything else is estimated from the picture**, to about 1–2 mm, or chosen so that the parts fit together. That includes sheet thickness, hole positions, screws, motors and the inside of the body. Measure the real parts before you cut or order anything.
 
+## License
+
+This model copies an existing kit, so it is not covered by the license on the other designs.
+
 ## Parts
 
 Sizes and volumes were measured in SOLIDWORKS after each file was saved and reopened. Sizes are in the part's own axes.
