@@ -121,3 +121,9 @@ Each file was saved, closed, reopened and measured in SOLIDWORKS. Size, volume a
 | [U bracket](parts/u_bracket.SLDPRT) | U-bracket 60 wide, 40 high, 4 mm thick, 30 deep, one 9 mm hole through both legs 28 mm up. | 60 × 40 × 30 | Plain Carbon Steel | 119.58 g |
 
 These checks cover geometry only. Nobody has checked the parts for strength or fitness for use.
+
+## License
+
+© 2026 Yousif Sani. The original designs and reference parts here are licensed under [Creative Commons Attribution 4.0](LICENSE). Anyone who uses, changes or shares them must give credit to Yousif Sani, link to the license, and say what they changed.
+
+The [rover](rover/README.md) is not included, because it was modelled from a picture of an existing kit.
